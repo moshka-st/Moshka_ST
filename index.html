@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мошка — Писатель • Философ • Поэт</title>
+    <meta
+      name="description"
+      content="Авторский мистический портал Миши Ошиева (Мошка): стихи, книги, философия и биография."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="butterfly-canvas" aria-hidden="true"></canvas>
+    <div class="mist"></div>
+
+    <header class="header glass">
+      <a class="logo" href="#hero" aria-label="На главную">
+        <span class="logo-icon">🦋</span>
+        <span>Мошка</span>
+      </a>
+      <nav class="nav">
+        <a href="#poems">Стихи</a>
+        <a href="#books">Книги</a>
+        <a href="#bio">Биография</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="section hero reveal">
+        <div class="hero-text">
+          <p class="pretitle">Авторский портал</p>
+          <h1>Миша Ошиев <span>«Мошка»</span></h1>
+          <p class="subtitle">Писатель • Философ • Поэт</p>
+          <p class="hero-description glow-text">
+            Я собираю миры из шёпота тишины, сумерек и света. Этот портал — вход в
+            истории души, где каждый текст становится отражением внутренней вселенной.
+          </p>
+          <div class="actions">
+            <a href="#" class="btn">Telegram</a>
+            <a href="#" class="btn">Boosty</a>
+            <a href="#" class="btn">VK</a>
+          </div>
+        </div>
+        <div class="hero-portrait">
+          <div class="portrait-frame">
+            <img
+              src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=900&q=80"
+              alt="Портрет автора"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="poems" class="section reveal">
+        <h2>Стихи</h2>
+        <div class="grid poems-grid">
+          <article class="card poem-card">
+            <h3>Ночная хризалида</h3>
+            <p class="excerpt">«Внутри тумана спит огонь, и бабочка зовёт меня по имени...»</p>
+            <button class="btn ghost toggle-poem" type="button">Читать</button>
+            <p class="hidden-text">
+              Пока мир дрожит под лунным пеплом, я учусь быть тихим светом среди
+              теней. И каждая строка — это крыло, которым душа касается вечности.
+            </p>
+          </article>
+          <article class="card poem-card">
+            <h3>Голос сумерек</h3>
+            <p class="excerpt">«Я слышал, как молчит рассвет, когда к нему приходят тени...»</p>
+            <button class="btn ghost toggle-poem" type="button">Читать</button>
+            <p class="hidden-text">
+              Между страхом и покоем лежит тонкая дорога. Я иду по ней босиком,
+              собирая философию сердца в ладони рассказчика.
+            </p>
+          </article>
+          <article class="card poem-card">
+            <h3>Фиолетовый след</h3>
+            <p class="excerpt">«Бабочка пишет в небе руны, и ночь запоминает каждую...»</p>
+            <button class="btn ghost toggle-poem" type="button">Читать</button>
+            <p class="hidden-text">
+              Если вдохновение приходит как шёпот, значит стоит замереть. В паузах
+              слышно, как рождаются слова, способные исцелить тишину.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="books" class="section reveal">
+        <h2>Книги</h2>
+        <div class="grid books-grid">
+          <article class="card book-card">
+            <div class="cover"></div>
+            <div>
+              <h3>Хроники лунного пепла</h3>
+              <p>Философское dark fantasy о памяти, боли и трансформации души.</p>
+              <span class="status in-progress">В процессе</span>
+              <a href="#" class="btn small">Открыть</a>
+            </div>
+          </article>
+          <article class="card book-card">
+            <div class="cover"></div>
+            <div>
+              <h3>Эхо тишины</h3>
+              <p>Сборник эссе и поэзии о внутреннем свете, одиночестве и вере.</p>
+              <span class="status published">Опубликовано</span>
+              <a href="#" class="btn small">Скачать</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="bio" class="section reveal">
+        <h2>Биография</h2>
+        <article class="scroll-card">
+          <p>
+            Путь Миши Ошиева начался с коротких заметок о снах и одиночестве. Со
+            временем записи превратились в рассказы о внутренних мирах, где
+            философия переплетается с фэнтези, а поэзия становится языком исцеления.
+          </p>
+          <p>
+            Главные темы автора — тишина, трансформация, надежда и память. В его
+            текстах мрак не пугает, а учит видеть искру света. Каждая книга — хроника
+            души, а каждый стих — шаг к себе.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Мошка. Портал творчества и философии.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
